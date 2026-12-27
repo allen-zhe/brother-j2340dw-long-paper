@@ -1,10 +1,10 @@
 # Brother MFC-J2340DW 长纸打印工具
 
-**永久免费，严禁以任何形式直接或间接牟利。** 如果你付费购买了本工具，请向卖家申请退款。请从[原项目](https://github.com/allen-zhe/brother-j2340dw-long-paper)下载。
+**商家可以用本工具接单、收费打印。工具和长纸功能开通必须免费，禁止售卖、收费代装或变相收取解锁费。** 如果你付费购买了本工具，请向卖家申请退款。请从[原项目](https://github.com/allen-zhe/brother-j2340dw-long-paper)下载。
 
 本工具将 Windows 上指定版本的 J2340DW 打印驱动的自定义纸长上限从 431.8 mm 调整到 1200 mm。可随时恢复原值。项目由用户独立维护，与 Brother 无隶属关系。
 
-[下载完整 ZIP](https://github.com/allen-zhe/brother-j2340dw-long-paper/archive/refs/heads/main.zip) · [中英文非商业许可](LICENSE) · [反馈问题](https://github.com/allen-zhe/brother-j2340dw-long-paper/issues)
+[下载完整 ZIP](https://github.com/allen-zhe/brother-j2340dw-long-paper/archive/refs/heads/main.zip) · [中英文许可](LICENSE) · [反馈问题](https://github.com/allen-zhe/brother-j2340dw-long-paper/issues)
 
 ## 使用前请确认
 
@@ -33,7 +33,7 @@
 
 ## 许可
 
-源码公开，仅限非商业用途。禁止收费代装、售卖、捆绑促销、商业打印及其他直接或间接牟利。免费转发须保留署名、原项目链接和完整许可。分享修改版须注明修改内容、日期，并免费提供同许可的对应源码。详见 [LICENSE](LICENSE)。
+打印店可以按米收取长纸打印费，也可以出售成品。不得向客户收取获取本工具或用它开通长纸功能的费用，包括以远程服务费、付费教程等名义收费。v1.0.0 原版用户也可选用本许可。免费转发须保留署名、原项目链接和完整许可。分享修改版须注明修改内容、日期，并免费提供同许可的对应源码。详见 [LICENSE](LICENSE)。
 
 ## English
 
@@ -41,4 +41,4 @@ This independent Windows utility changes the custom paper length limit from 431.
 
 Extract the complete ZIP, inspect the scripts, back up the configuration and clear pending jobs. Run Enable.cmd as administrator, then Check.cmd for a read-only test. Reopen your application and select a custom size, portrait, single-sided, 100% scale. Restore.cmd reverses the setting. No firmware or vendor drivers are included.
 
-**Non-commercial use only.** No direct or indirect commercial gain. See the [bilingual license](LICENSE) for redistribution and source requirements.
+**Commercial printing is welcome.** You may charge for prints. Do not charge for the Tool or for enabling long-paper printing with it. This license is also available for the original v1.0.0 release. See the [bilingual license](LICENSE) for redistribution and source requirements.

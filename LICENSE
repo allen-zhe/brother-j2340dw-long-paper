@@ -1,5 +1,5 @@
-J2340DW 长纸打印工具非商业许可证 1.0
-J2340DW Long Paper Non-Commercial License 1.0
+J2340DW 长纸打印工具免费使用与分享许可证 1.1
+J2340DW Long Paper Free Use and Sharing License 1.1
 
 Copyright (c) 2026 allen-zhe
 https://github.com/allen-zhe/brother-j2340dw-long-paper
@@ -8,16 +8,14 @@ https://github.com/allen-zhe/brother-j2340dw-long-paper
 
 1. 范围。本许可适用于本项目中权利人有权许可的脚本、文档及其他原创材料（合称“本工具”），包括其全部或部分及其修改、翻译、移植、封装和衍生版本。本许可不授予任何第三方驱动程序、固件、商标或其他第三方材料的权利。
 
-2. 授权。在遵守本许可的前提下，权利人授予你全球范围、免费、非独占的许可，仅为非商业目的使用、学习、复制、修改、翻译本工具及免费分享原版或衍生版本。未明确授予的权利予以保留。
+2. 授权。权利人授予个人、企业及其他组织全球范围、免费、非独占的许可，允许使用、学习、复制、修改、翻译本工具，并按本许可免费分享原版和衍生版本。此授权也适用于本项目 v1.0.0 的原始发布内容，持有该版本的用户可选择按本许可使用。
 
-3. 严禁商业盈利。禁止将本工具全部或部分用于商业经营、谋求任何直接或间接经济利益或其他商业优势，无论是否实际获利，也无论是否单独对本工具收费。禁止行为包括但不限于
-   (a) 出售、出租、收费下载、付费群分享、积分兑换、广告引流、推广返佣或以捐赠作为获取条件；
-   (b) 收费安装、远程协助、维修、培训、技术支持、代打或利用本工具开展营利性打印业务；
-   (c) 与打印机、耗材、软件、课程或服务捆绑销售，作为促销赠品，或集成到商业产品或服务中；
-   (d) 企业内部为商业经营使用，或以第三方、改名、改写、拆分或其他方式规避上述限制。
-   仅使用常规公共托管平台免费分享本工具且分享者不借此谋取商业利益，符合本条。本许可不限制法律规定无需权利人授权即可实施的行为。
+3. 可以收取打印费，禁止收取工具费或长纸功能开通费。
+   (a) 允许商业打印。个人、打印店和企业均可在自己的经营活动中使用本工具。可承接收费打印订单、出售印刷品并自由定价，包括按长纸尺寸、耗材或加工难度收费。打印所得收入无需分成，印刷品无需署名或附带本许可。
+   (b) 禁止向他人收取获得本工具、修改版或使用本工具开通 J2340DW 长纸功能的费用。包括出售工具、收费下载、付费入群领取、收费提供解锁教程、代装、远程配置或上门开通。不得通过改名、拆分收费、强制打赏、捆绑加价或第三方代收变相收费。
+   (c) 允许免费帮助他人设置。正常销售设备、提供维修或其他服务仍可收费，前提是没有就本工具或长纸功能开通另行收费或变相收取对价。本许可不限制独立开发且未使用本工具或其衍生版本的方案，也不限制依法无须授权的行为。
 
-4. 分享条件。每次分享须免费，保留作者署名、版权声明、上述原项目网址及本许可完整中英文文本。分享修改版时须标明修改内容、日期，并同时免费提供对应的可编辑源代码。衍生版本必须完整沿用本许可，不得重新授权商用、附加相冲突的条款或冒充官方版本。
+4. 分享条件。每次分享须免费，保留作者署名、版权声明、上述原项目网址及本许可完整中英文文本。分享修改版时须标明修改内容、日期，并同时免费提供对应的可编辑源代码。衍生版本必须完整沿用本许可，不得授权他人收取第 3 条禁止的费用、附加相冲突的条款或冒充官方版本。
 
 5. 终止。违反任一条款，本许可授予你的权利自动终止，你须立即停止未经授权的使用和传播。已经合规取得副本且持续遵守本许可的其他接收者不受影响。
 
@@ -29,16 +27,14 @@ English
 
 1. Scope. This license covers the scripts, documentation and other original material the rights holder may license in this project (the "Tool"), in whole or in part, including modifications, translations, ports, repackagings and derivative versions. No rights are granted in third-party drivers, firmware, trademarks or other third-party material.
 
-2. Grant. Subject to these terms, the rights holder grants you a worldwide, royalty-free, non-exclusive license to use, study, copy, modify and translate the Tool and to share original or derivative versions free of charge, solely for non-commercial purposes. All rights not expressly granted are reserved.
+2. Grant. The rights holder grants individuals, businesses and other organizations a worldwide, royalty-free, non-exclusive license to use, study, copy, modify and translate the Tool and to share original and derivative versions free of charge under these terms. Recipients of the original v1.0.0 release may also choose to use it under this license.
 
-3. Strict prohibition on commercial gain. No part of the Tool may be used for business operations, to seek any direct or indirect financial benefit or other commercial advantage, whether or not a profit is realized or the Tool is separately priced. Prohibited activities include, without limitation,
-   (a) sales, rentals, paid downloads, paid groups, point redemption, advertising funnels, referral commissions or requiring donations for access,
-   (b) paid installation, remote assistance, repair, training, support, print services or operating a for-profit printing business using the Tool,
-   (c) bundling with sales of printers, supplies, software, courses or services, promotional giveaways or integration into commercial products or services, and
-   (d) internal use for business operations or evasion through third parties, renaming, rewriting, splitting or other means.
-   Free sharing on ordinary public hosting platforms without seeking commercial benefit from sharing is permitted. This license does not restrict acts that applicable law permits without authorization.
+3. Printing fees are allowed. Charges for the Tool or for enabling long-paper support are prohibited.
+   (a) Commercial printing is permitted. Individuals, print shops and companies may use the Tool in their operations, accept paid print jobs and sell printed products at freely chosen prices, including charges based on paper length, materials or processing complexity. No revenue sharing, attribution or license notice is required on printed output.
+   (b) Do not charge others for access to the Tool or its derivatives or for using them to enable J2340DW long-paper printing. This includes sales, paid downloads, paid membership for access, paid activation tutorials, installation, remote setup and on-site activation. Disguised charges through relabeling, split fees, compulsory donations, bundle markups or intermediaries are also prohibited.
+   (c) Free assistance is permitted. Ordinary equipment sales, repairs and other services may be charged for provided there is no explicit or disguised consideration for the Tool or activation. This license does not restrict independently developed solutions that do not use the Tool or its derivatives, or acts permitted by law without authorization.
 
-4. Sharing. All sharing must be free of charge and retain author attribution, copyright notices, the original project URL above and the complete Chinese and English license. When sharing changes, identify and date them and provide corresponding editable source code free of charge at the same time. Derivatives must keep this license in full. Commercial relicensing, conflicting terms and misrepresentation as an official version are prohibited.
+4. Sharing. All sharing must be free of charge and retain author attribution, copyright notices, the original project URL above and the complete Chinese and English license. When sharing changes, identify and date them and provide corresponding editable source code free of charge at the same time. Derivatives must keep this license in full. Authorizing charges prohibited by Section 3, conflicting terms and misrepresentation as an official version are prohibited.
 
 5. Termination. Breach of any term automatically terminates your rights under this license. You must immediately cease unauthorized use and distribution. Other recipients who received copies in compliance with this license and remain compliant retain their rights.
 
