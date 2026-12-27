@@ -1,0 +1,47 @@
+J2340DW 长纸打印工具非商业许可证 1.0
+J2340DW Long Paper Non-Commercial License 1.0
+
+Copyright (c) 2026 allen-zhe
+https://github.com/allen-zhe/brother-j2340dw-long-paper
+
+中文
+
+1. 范围。本许可适用于本项目中权利人有权许可的脚本、文档及其他原创材料（合称“本工具”），包括其全部或部分及其修改、翻译、移植、封装和衍生版本。本许可不授予任何第三方驱动程序、固件、商标或其他第三方材料的权利。
+
+2. 授权。在遵守本许可的前提下，权利人授予你全球范围、免费、非独占的许可，仅为非商业目的使用、学习、复制、修改、翻译本工具及免费分享原版或衍生版本。未明确授予的权利予以保留。
+
+3. 严禁商业盈利。禁止将本工具全部或部分用于商业经营、谋求任何直接或间接经济利益或其他商业优势，无论是否实际获利，也无论是否单独对本工具收费。禁止行为包括但不限于
+   (a) 出售、出租、收费下载、付费群分享、积分兑换、广告引流、推广返佣或以捐赠作为获取条件；
+   (b) 收费安装、远程协助、维修、培训、技术支持、代打或利用本工具开展营利性打印业务；
+   (c) 与打印机、耗材、软件、课程或服务捆绑销售，作为促销赠品，或集成到商业产品或服务中；
+   (d) 企业内部为商业经营使用，或以第三方、改名、改写、拆分或其他方式规避上述限制。
+   仅使用常规公共托管平台免费分享本工具且分享者不借此谋取商业利益，符合本条。本许可不限制法律规定无需权利人授权即可实施的行为。
+
+4. 分享条件。每次分享须免费，保留作者署名、版权声明、上述原项目网址及本许可完整中英文文本。分享修改版时须标明修改内容、日期，并同时免费提供对应的可编辑源代码。衍生版本必须完整沿用本许可，不得重新授权商用、附加相冲突的条款或冒充官方版本。
+
+5. 终止。违反任一条款，本许可授予你的权利自动终止，你须立即停止未经授权的使用和传播。已经合规取得副本且持续遵守本许可的其他接收者不受影响。
+
+6. 免责声明。本工具按现状提供，无任何明示或默示保证。修改打印配置可能导致打印失败、卡纸、设备损坏或其他损失。请自行评估和备份。在适用法律允许的最大范围内，作者和贡献者对因使用或无法使用本工具导致的损失不承担责任。
+
+7. 语言。中英文文本共同构成本许可，如有歧义或冲突，以中文为准。
+
+English
+
+1. Scope. This license covers the scripts, documentation and other original material the rights holder may license in this project (the "Tool"), in whole or in part, including modifications, translations, ports, repackagings and derivative versions. No rights are granted in third-party drivers, firmware, trademarks or other third-party material.
+
+2. Grant. Subject to these terms, the rights holder grants you a worldwide, royalty-free, non-exclusive license to use, study, copy, modify and translate the Tool and to share original or derivative versions free of charge, solely for non-commercial purposes. All rights not expressly granted are reserved.
+
+3. Strict prohibition on commercial gain. No part of the Tool may be used for business operations, to seek any direct or indirect financial benefit or other commercial advantage, whether or not a profit is realized or the Tool is separately priced. Prohibited activities include, without limitation,
+   (a) sales, rentals, paid downloads, paid groups, point redemption, advertising funnels, referral commissions or requiring donations for access,
+   (b) paid installation, remote assistance, repair, training, support, print services or operating a for-profit printing business using the Tool,
+   (c) bundling with sales of printers, supplies, software, courses or services, promotional giveaways or integration into commercial products or services, and
+   (d) internal use for business operations or evasion through third parties, renaming, rewriting, splitting or other means.
+   Free sharing on ordinary public hosting platforms without seeking commercial benefit from sharing is permitted. This license does not restrict acts that applicable law permits without authorization.
+
+4. Sharing. All sharing must be free of charge and retain author attribution, copyright notices, the original project URL above and the complete Chinese and English license. When sharing changes, identify and date them and provide corresponding editable source code free of charge at the same time. Derivatives must keep this license in full. Commercial relicensing, conflicting terms and misrepresentation as an official version are prohibited.
+
+5. Termination. Breach of any term automatically terminates your rights under this license. You must immediately cease unauthorized use and distribution. Other recipients who received copies in compliance with this license and remain compliant retain their rights.
+
+6. Disclaimer. The Tool is provided as is, without express or implied warranties. Changing print settings may cause print failures, jams, equipment damage or other losses. Assess risks and make backups. To the fullest extent allowed by applicable law, authors and contributors disclaim liability for losses arising from use of or inability to use the Tool.
+
+7. Language. Both texts form this license. The Chinese text prevails in case of ambiguity or conflict.
