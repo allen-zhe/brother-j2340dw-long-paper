@@ -1,10 +1,23 @@
 # Brother MFC-J2340DW 长纸打印工具
 
-**商家可以用本工具接单、收费打印。工具和长纸功能开通必须免费，禁止售卖、收费代装或变相收取解锁费。** 如果你付费购买了本工具，请向卖家申请退款。请从[原项目](https://github.com/allen-zhe/brother-j2340dw-long-paper)下载。
+**工具和长纸解锁本身免费。可以收费打印，也可以收取代装人工费，但须在客户决定付费前明确告知可免费自行解锁。**
 
 本工具将 Windows 上指定版本的 J2340DW 打印驱动的自定义纸长上限从 431.8 mm 调整到 1200 mm。可随时恢复原值。项目由用户独立维护，与 Brother 无隶属关系。
 
 [下载完整 ZIP](https://github.com/allen-zhe/brother-j2340dw-long-paper/archive/refs/heads/main.zip) · [中英文许可](LICENSE) · [反馈问题](https://github.com/allen-zhe/brother-j2340dw-long-paper/issues)
+
+## 下载长纸测试页
+
+点击尺寸下载单页 PDF。完整压缩包的 test-pages 文件夹也包含全部四张。
+
+| PDF 下载 | 用途 |
+| --- | --- |
+| [210 × 500 mm](https://github.com/allen-zhe/brother-j2340dw-long-paper/releases/download/v1.0.2/210x500mm.pdf) | 首次试打，检查能否越过 431.8 mm |
+| [297 × 800 mm](https://github.com/allen-zhe/brother-j2340dw-long-paper/releases/download/v1.0.2/297x800mm.pdf) | 检查宽幅走纸 |
+| [210 × 1200 mm](https://github.com/allen-zhe/brother-j2340dw-long-paper/releases/download/v1.0.2/210x1200mm.pdf) | 测试 210 mm 宽的长纸 |
+| [297 × 1200 mm](https://github.com/allen-zhe/brother-j2340dw-long-paper/releases/download/v1.0.2/297x1200mm.pdf) | 测试驱动允许的最大尺寸 |
+
+建议先用 210 × 500 mm 的整张纸试打。设置与 PDF 一致的纸张尺寸，选择纵向、单面、实际大小 100%，关闭适合页面。检查横线是否为 100 mm、纸尾两个十字是否完整。297 × 800 mm 页中段留白是原测试设计，请用整张纸，勿拼接。
 
 ## 使用前请确认
 
@@ -31,9 +44,17 @@
 
 错误码 10 或 11 表示路径或配置不匹配，12 表示有打印作业，13 或 14 表示校验失败，15 表示系统操作失败。请勿跳过校验。驱动更新可能覆盖调整。若还原失败，可重新安装对应的官方驱动。反馈时提供系统、驱动版本、错误码和配置哈希即可，请勿上传原厂文件或个人信息。
 
-## 许可
+## 哪些费用可以收？
 
-打印店可以按米收取长纸打印费，也可以出售成品。不得向客户收取获取本工具或用它开通长纸功能的费用，包括以远程服务费、付费教程等名义收费。v1.0.0 原版用户也可选用本许可。免费转发须保留署名、原项目链接和完整许可。分享修改版须注明修改内容、日期，并免费提供同许可的对应源码。详见 [LICENSE](LICENSE)。
+- **打印费**　打印店可以接单、按米计价、出售成品。普通打印订单无需向顾客说明解锁方式。
+- **代装人工费**　远程或上门安装均可收费。客户决定是否付费前，必须明确告知可免费自行解锁，客户知情并选择代装后才能收费。
+- **工具费、解锁授权费**　禁止收取。不得隐瞒免费途径、出售工具或把解锁费改名为人工费。
+
+代装时可直接这样告知客户
+
+> 这款工具和解锁长纸功能都是免费的，您可以从[项目主页](https://github.com/allen-zhe/brother-j2340dw-long-paper)下载，自己操作不花钱。如果您希望我帮忙安装和设置，我收取 ___ 元人工费，您可以自由选择。
+
+v1.0.0 和 v1.0.1 原版用户也可选择按新版许可使用，无需重装。免费转发须保留署名、原项目链接和完整许可。分享修改版须注明修改内容、日期，并免费提供同许可的对应源码。详见 [LICENSE](LICENSE)。
 
 ## English
 
@@ -41,4 +62,4 @@ This independent Windows utility changes the custom paper length limit from 431.
 
 Extract the complete ZIP, inspect the scripts, back up the configuration and clear pending jobs. Run Enable.cmd as administrator, then Check.cmd for a read-only test. Reopen your application and select a custom size, portrait, single-sided, 100% scale. Restore.cmd reverses the setting. No firmware or vendor drivers are included.
 
-**Commercial printing is welcome.** You may charge for prints. Do not charge for the Tool or for enabling long-paper printing with it. This license is also available for the original v1.0.0 release. See the [bilingual license](LICENSE) for redistribution and source requirements.
+**Commercial printing is permitted.** You may charge for optional setup labor if, before customers decide whether to pay, you clearly explain that the Tool and activation are free and that they may download and run it themselves at no cost. Never sell the Tool or charge an activation fee. See the [bilingual license](LICENSE). Four single-page test PDFs are included in test-pages. Print at actual size.

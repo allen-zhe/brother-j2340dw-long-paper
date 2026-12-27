@@ -1,5 +1,5 @@
-J2340DW 长纸打印工具免费使用与分享许可证 1.1
-J2340DW Long Paper Free Use and Sharing License 1.1
+J2340DW 长纸打印工具免费使用与分享许可证 1.2
+J2340DW Long Paper Free Use and Sharing License 1.2
 
 Copyright (c) 2026 allen-zhe
 https://github.com/allen-zhe/brother-j2340dw-long-paper
@@ -8,12 +8,13 @@ https://github.com/allen-zhe/brother-j2340dw-long-paper
 
 1. 范围。本许可适用于本项目中权利人有权许可的脚本、文档及其他原创材料（合称“本工具”），包括其全部或部分及其修改、翻译、移植、封装和衍生版本。本许可不授予任何第三方驱动程序、固件、商标或其他第三方材料的权利。
 
-2. 授权。权利人授予个人、企业及其他组织全球范围、免费、非独占的许可，允许使用、学习、复制、修改、翻译本工具，并按本许可免费分享原版和衍生版本。此授权也适用于本项目 v1.0.0 的原始发布内容，持有该版本的用户可选择按本许可使用。
+2. 授权。权利人授予个人、企业及其他组织全球范围、免费、非独占的许可，允许使用、学习、复制、修改、翻译本工具，并按本许可免费分享原版和衍生版本。此授权也适用于本项目 v1.0.0 和 v1.0.1 的原始发布内容，持有该版本的用户可选择按本许可使用。
 
-3. 可以收取打印费，禁止收取工具费或长纸功能开通费。
+3. 工具和解锁本身免费，允许收费打印和事先告知后的有偿代装。
    (a) 允许商业打印。个人、打印店和企业均可在自己的经营活动中使用本工具。可承接收费打印订单、出售印刷品并自由定价，包括按长纸尺寸、耗材或加工难度收费。打印所得收入无需分成，印刷品无需署名或附带本许可。
-   (b) 禁止向他人收取获得本工具、修改版或使用本工具开通 J2340DW 长纸功能的费用。包括出售工具、收费下载、付费入群领取、收费提供解锁教程、代装、远程配置或上门开通。不得通过改名、拆分收费、强制打赏、捆绑加价或第三方代收变相收费。
-   (c) 允许免费帮助他人设置。正常销售设备、提供维修或其他服务仍可收费，前提是没有就本工具或长纸功能开通另行收费或变相收取对价。本许可不限制独立开发且未使用本工具或其衍生版本的方案，也不限制依法无须授权的行为。
+   (b) 允许收取代装人工费，包括远程协助和上门安装、配置、调试。客户决定是否付费之前，服务者必须明确告知客户，本工具及长纸解锁本身免费，客户可自行免费下载和操作，所收费用仅为可选的人工服务费。客户知情后自愿选择该服务，服务者方可收费。此告知义务不适用于普通打印订单。
+   (c) 禁止出售本工具或修改版、收费下载、付费入群领取、售卖基于本工具的解锁教程或收取解锁授权费。不得隐瞒免费途径、谎称必须付费才能解锁，或把工具费、授权费改称人工费等变相收取。
+   (d) 允许免费帮助他人设置。本许可不限制独立开发且未使用本工具或其衍生版本的方案，也不限制依法无须授权的行为。
 
 4. 分享条件。每次分享须免费，保留作者署名、版权声明、上述原项目网址及本许可完整中英文文本。分享修改版时须标明修改内容、日期，并同时免费提供对应的可编辑源代码。衍生版本必须完整沿用本许可，不得授权他人收取第 3 条禁止的费用、附加相冲突的条款或冒充官方版本。
 
@@ -27,12 +28,13 @@ English
 
 1. Scope. This license covers the scripts, documentation and other original material the rights holder may license in this project (the "Tool"), in whole or in part, including modifications, translations, ports, repackagings and derivative versions. No rights are granted in third-party drivers, firmware, trademarks or other third-party material.
 
-2. Grant. The rights holder grants individuals, businesses and other organizations a worldwide, royalty-free, non-exclusive license to use, study, copy, modify and translate the Tool and to share original and derivative versions free of charge under these terms. Recipients of the original v1.0.0 release may also choose to use it under this license.
+2. Grant. The rights holder grants individuals, businesses and other organizations a worldwide, royalty-free, non-exclusive license to use, study, copy, modify and translate the Tool and to share original and derivative versions free of charge under these terms. Recipients of the original v1.0.0 and v1.0.1 releases may also choose to use it under this license.
 
-3. Printing fees are allowed. Charges for the Tool or for enabling long-paper support are prohibited.
+3. The Tool and activation are free. Commercial printing and paid setup with advance disclosure are permitted.
    (a) Commercial printing is permitted. Individuals, print shops and companies may use the Tool in their operations, accept paid print jobs and sell printed products at freely chosen prices, including charges based on paper length, materials or processing complexity. No revenue sharing, attribution or license notice is required on printed output.
-   (b) Do not charge others for access to the Tool or its derivatives or for using them to enable J2340DW long-paper printing. This includes sales, paid downloads, paid membership for access, paid activation tutorials, installation, remote setup and on-site activation. Disguised charges through relabeling, split fees, compulsory donations, bundle markups or intermediaries are also prohibited.
-   (c) Free assistance is permitted. Ordinary equipment sales, repairs and other services may be charged for provided there is no explicit or disguised consideration for the Tool or activation. This license does not restrict independently developed solutions that do not use the Tool or its derivatives, or acts permitted by law without authorization.
+   (b) Providers may charge for installation, configuration and troubleshooting, remotely or on site. Before customers decide whether to pay, providers must clearly explain that the Tool and long-paper activation itself are free, that customers can download and use the Tool themselves at no charge, and that the fee covers only optional labor. Providers may charge only if the informed customer chooses assistance. This disclosure does not apply to ordinary print orders.
+   (c) Do not sell the Tool or derivatives, charge for downloads, group access to the Tool, activation tutorials based on the Tool or activation licenses. Do not hide the free option, claim payment is necessary for activation, or disguise a tool or license charge as a labor fee or another fee.
+   (d) Free assistance is permitted. This license does not restrict independently developed solutions that do not use the Tool or its derivatives, or acts permitted by law without authorization.
 
 4. Sharing. All sharing must be free of charge and retain author attribution, copyright notices, the original project URL above and the complete Chinese and English license. When sharing changes, identify and date them and provide corresponding editable source code free of charge at the same time. Derivatives must keep this license in full. Authorizing charges prohibited by Section 3, conflicting terms and misrepresentation as an official version are prohibited.
 
